@@ -1,5 +1,5 @@
 > ## Moved to PentaFrame 2.0
-> This repository is now part of **[PentaFrame 2.0](https://github.com/sergmudrea/PentaFrame/tree/main/modules/pfmd)** (folder `modules/pfmd`, with its full history). Changes go there; this copy is kept read-only.
+> This repository is now part of **[PentaFrame 2.0](https://github.com/sergmudrea/PentaFrame-2.0/tree/main/modules/pfmd)** (folder `modules/pfmd`, with its full history). Changes go there; this copy is kept read-only.
 >
 > **Перенесено в PentaFrame 2.0**, папка `modules/pfmd`, с полной историей. Изменения — там; здесь копия только для чтения.
 
