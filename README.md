@@ -1,3 +1,8 @@
+> ## Moved to PentaFrame 2.0
+> This repository is now part of **[PentaFrame 2.0](https://github.com/sergmudrea/PentaFrame/tree/main/modules/pfmd)** (folder `modules/pfmd`, with its full history). Changes go there; this copy is kept read-only.
+>
+> **Перенесено в PentaFrame 2.0**, папка `modules/pfmd`, с полной историей. Изменения — там; здесь копия только для чтения.
+
 # PentaFrame Module Daemon (pfmd)
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
